@@ -1,0 +1,2 @@
+const name = 'โน๊ต'
+document.querySelector('#greeting').textContent = `ยินดีต้อนรับ ดูแลโดย ${name}`
